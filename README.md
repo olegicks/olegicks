@@ -1,8 +1,8 @@
 ## Who am I?
 
-Computer Science student in Vienna focused on backend development, software engineering, application security, and cloud systems.
+Computer Science student in Vienna focused on backend development, software engineering, application security, and data.
 
-Building practical projects with Python, web technologies, AI, security tooling, and containerized infrastructure.
+Building practical projects with Python, web technologies, AI, security tooling, and data-driven applications.
 
 ## Skills
 
