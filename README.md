@@ -6,17 +6,17 @@ Building practical projects with Python, web technologies, AI, security tooling,
 
 ## Skills
 
-**Languages:** Python, Java, C++, JavaScript, TypeScript
+**Languages:** Python, Java, C++, JavaScript, TypeScript, SQL
 
 **Backend:** FastAPI, Django, Django REST Framework, REST APIs, Pydantic
 
-**Security:** AppSec, SAST, Bandit, OWASP, CWE, secret detection, rate limiting
+**Security:** Application Security, SAST, Bandit, OWASP, CWE, Secret Detection, Rate Limiting
 
-**AI / ML:** OpenAI API, CatBoost, scikit-learn, Pandas, NumPy, Jupyter
-
-**Cloud / DevOps:** Docker, Docker Compose, Linux, Azure, Vercel, Render, GitHub
+**Data & Analytics:** SQL, Power BI, Excel, Pandas, NumPy, Jupyter Notebook, CatBoost, scikit-learn
 
 **Frontend:** React, Vite, Monaco Editor, React Flow
+
+**Tools & Infrastructure:** Docker, Docker Compose, Linux, Azure, Git, GitHub
 
 **Databases:** PostgreSQL, SQLite
 
