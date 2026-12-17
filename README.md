@@ -1,25 +1,22 @@
-## Who am I?
+## Hi, I'm Oleh 👋
 
-Computer Science student in Vienna focused on backend development, software engineering, application security, and data.
+Computer Science student at the University of Vienna. I build AI products end to end and care about where they break: validation, tests, evaluation and security from the start.
 
-Building practical projects with Python, web technologies, AI, security tooling, and data-driven applications.
+### What I work on
+- **AI & LLMs:** agents with tool calling, RAG, structured outputs, evals and calibration
+- **Backend & data:** Python, FastAPI, PostgreSQL, data pipelines, automation with GitHub Actions and n8n
 
-## Skills
+### Featured projects
+- **[SignalForge AI](https://github.com/olegicks/SignalForge-AI)**: live pipeline that turns daily news into stock signals and honestly measures how they perform
+- **[SpecCheck](https://github.com/olegicks/SpecCheck)**: LLM agent that checks requirements against datasheets, every result backed by a verified quote
+- **[AI AppSec Reviewer](https://github.com/olegicks/ai-appsec-reviewer)**: hybrid rules + LLM security review with risk scoring and ISO 27001 mapping
 
-**Languages:** Python, Java, C++, JavaScript, TypeScript, SQL
+### Tech
+**Languages:** Python, Java, TypeScript, JavaScript, SQL, C++
+**AI:** OpenAI API, Structured Outputs, pgvector, LLM agents, RAG, evals, Claude Code, Codex
+**Backend:** FastAPI, Django, Pydantic, REST APIs
+**Data:** PostgreSQL, pandas, scikit-learn, CatBoost, Power BI
+**Infra:** Docker, Linux, Azure, GitHub Actions, n8n, CI/CD
+**Frontend:** React, Vite
 
-**Backend:** FastAPI, Django, Django REST Framework, REST APIs, Pydantic
-
-**Security:** Application Security, SAST, Bandit, OWASP, CWE, Secret Detection, Rate Limiting
-
-**Data & Analytics:** SQL, Power BI, Excel, Pandas, NumPy, Jupyter Notebook, CatBoost, scikit-learn
-
-**Frontend:** React, Vite, Monaco Editor, React Flow
-
-**Tools & Infrastructure:** Docker, Docker Compose, Linux, Azure, Git, GitHub
-
-**Databases:** PostgreSQL, SQLite
-
-## How to reach me
-
-Email: **sholeg2005@gmail.com**  
+📫 sholeg2005@gmail.com · [Portfolio](https://oleh-shynkaryk.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/oleh-shynkaryk-090134283/)
